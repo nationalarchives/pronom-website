@@ -48,7 +48,7 @@ cd html
 aws s3 sync --content-type text/css --cache-control "public, max-age=86400, s-maxage=2592000" --exclude "*" --include "*.css" . $S3_URL
 aws s3 sync --content-type text/javascript --cache-control "public, max-age=86400, s-maxage=2592000" --exclude "*" --include "*.js" . $S3_URL
 aws s3 sync --content-type application/xml --cache-control "public, max-age=86400, s-maxage=2592000" --exclude "*" --include "*.xml" . $S3_URL
-aws s3 sync --content-type text/plain --cache-control "public, max-age=60, s-maxage=2592000" --exclude "*" --include "*.txt" . $S3_URL
+aws s3 sync --content-type text/plain --cache-control "public, max-age=86400, s-maxage=2592000" --exclude "*" --include "*.txt" . $S3_URL
 aws s3 sync --content-type image/x-icon --cache-control max-age=31536000 --exclude "*" --include "*.ico" . $S3_URL
 aws s3 sync --content-type image/png --cache-control max-age=31536000 --exclude "*" --include "*.png" . $S3_URL
 aws s3 sync --content-type image/webp --cache-control max-age=31536000 --exclude "*" --include "*.webp" . $S3_URL
