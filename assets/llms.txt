@@ -1,0 +1,29 @@
+# PRONOM
+
+> PRONOM is The National Archives (UK)'s online database of clear, reliable information about digital file formats.
+
+PRONOM helps archivists and others understand the technical details of digital files and support their continued accessibility. It contains details of more than 2,000 file formats, including format names and versions, background information, links to further resources, and technical identification details such as file format signatures.
+
+The data is researched by The National Archives (UK) and contributed by archives and related organisations worldwide. PRONOM data is used by tools such as [DROID](https://www.nationalarchives.gov.uk/droid) to identify files and support their management and preservation. PRONOM is freely available.
+
+## Using PRONOM
+
+- [Search PRONOM](https://pronom.nationalarchives.gov.uk/): search by format name (for example, `Microsoft Word`), PRONOM Unique Identifier (PUID, for example, `fmt/2000`), or file extension (including its leading dot, for example, `.doc`).
+- [About PRONOM](https://pronom.nationalarchives.gov.uk/about): background, data access, contribution guidance, and information about the new website.
+- [Browse PRONOM releases](https://pronom.nationalarchives.gov.uk/releases)
+
+## Accessing PRONOM data
+
+- [Full dataset on GitHub](https://github.com/nationalarchives/pronom/tree/develop/signatures) (JSON files).
+- Format identification details are available as XML or JSON by appending `.xml` or `.json` to a format page URL, for example [fmt/1.xml](https://pronom.nationalarchives.gov.uk/fmt/1.xml) and [fmt/1.json](https://pronom.nationalarchives.gov.uk/fmt/1.json).
+- [signatures.json](https://pronom.nationalarchives.gov.uk/signatures.json) lists binary and container signature versions, including links to the latest and previous sets.
+- [Latest binary signature](https://pronom.nationalarchives.gov.uk/binary-signature.xml).
+- [Latest container signature](https://pronom.nationalarchives.gov.uk/container-signature.xml).
+- [Release notes](https://pronom.nationalarchives.gov.uk/release-notes.xml).
+- [PRONOM source code and technical documentation](https://github.com/nationalarchives/pronom).
+
+## Contributing and feedback
+
+To suggest new or improved format information, submit an issue to the [PRONOM Research repository](https://github.com/digital-preservation/PRONOM_Research/tree/main) or email [pronom@nationalarchives.gov.uk](mailto:pronom@nationalarchives.gov.uk). Feedback on the beta website can be sent through the [feedback form](https://www.smartsurvey.co.uk/s/pronom/).
+
+The new beta website launched in October 2026, replacing the previous system. The former site is available in the [UK Government Web Archive](https://webarchive.nationalarchives.gov.uk/ukgwa/20261006120821/https:/www.nationalarchives.gov.uk/PRONOM/Default.aspx).

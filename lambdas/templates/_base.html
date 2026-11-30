@@ -66,6 +66,8 @@
   {%- if path %}
   <link rel="canonical" href="{{ site_root | trim('/') }}/{{ path | trim('/') }}">
   {%- endif %}
+
+  <link rel="describedby" href="{{ site_root | trim('/') }}/llms.txt">
 {% endblock %}
 
 {% block head %}
