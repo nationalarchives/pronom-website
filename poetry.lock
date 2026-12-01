@@ -280,14 +280,14 @@ files = [
 
 [[package]]
 name = "fastcore"
-version = "2.2.33"
+version = "2.2.46"
 description = "Python supercharged for fastai development"
 optional = false
 python-versions = ">=3.10"
 groups = ["main"]
 files = [
-    {file = "fastcore-2.2.33-py3-none-any.whl", hash = "sha256:2c29d35263d88d21d6c3c5ddef92fe3547161e4af0d3efcd324a6277de1a4fba"},
-    {file = "fastcore-2.2.33.tar.gz", hash = "sha256:919cc6d182e633a206238bfaacb39f37b7da985974568121347eedf0bec602c0"},
+    {file = "fastcore-2.2.46-py3-none-any.whl", hash = "sha256:112dfc15a04f6de551645680f4458ad3d03be9114344706de78c546a69f1386b"},
+    {file = "fastcore-2.2.46.tar.gz", hash = "sha256:882f647b70a8f1de1202c68d30da1fae3d8c3522517f88f5aad0f83f9b37407c"},
 ]
 
 [package.extras]
@@ -850,4 +850,4 @@ watchdog = ["watchdog (>=2.3)"]
 [metadata]
 lock-version = "2.1"
 python-versions = "^3.12"
-content-hash = "5ef058aecd7de57efe858b1ea51d393719c1c18a5c96b05f99acb790cbcc2d74"
+content-hash = "036b4280f9e1e997dea82f68942b2973a4e0fb1f34771c0f25386fefe42f59d4"
