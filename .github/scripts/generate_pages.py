@@ -382,8 +382,11 @@ def create_xml_sitemap(releases, actors, formats):
 
 
 def run():
-    with open("site/loc/fdd_puid_mapping.json", encoding="utf-8") as mappings_file:
-        fdd_puid_mapping = json.load(mappings_file)
+    # The fdd_puid_mapping functionality is not available in prod until we have confirmed with everyone involved.
+    fdd_puid_mapping = {}
+    if os.environ.get("ENVIRONMENT", "prod") != "prod":
+        with open("site/loc/fdd_puid_mapping.json", encoding="utf-8") as mappings_file:
+            fdd_puid_mapping = json.load(mappings_file)
     releases, latest_release = get_releases()
 
     with open("site/about", "w") as about_page:
