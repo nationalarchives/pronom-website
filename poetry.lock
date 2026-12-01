@@ -357,14 +357,14 @@ dotenv = ["python-dotenv"]
 
 [[package]]
 name = "ghapi"
-version = "2.1.4"
+version = "2.1.5"
 description = "A python client for the GitHub API"
 optional = false
 python-versions = ">=3.10"
 groups = ["main"]
 files = [
-    {file = "ghapi-2.1.4-py3-none-any.whl", hash = "sha256:a2256802663bab9f979cad38da194eb540221cb02e069b554b22ce0a0ddb7ddc"},
-    {file = "ghapi-2.1.4.tar.gz", hash = "sha256:100893f3ded361b2c063607d85b035ca74ad93e71e1788837c55a3972bdad733"},
+    {file = "ghapi-2.1.5-py3-none-any.whl", hash = "sha256:26f4a05c2f52ee699388d0c6979a7a6b0583c9f428b6549a79deb7115d7f4c7d"},
+    {file = "ghapi-2.1.5.tar.gz", hash = "sha256:39f8828d632da6604797a564d8397dce721b5030b10c201c2d22256c0c58e484"},
 ]
 
 [package.dependencies]
@@ -373,7 +373,7 @@ fastspec = ">=0.2.5"
 fasttransport = ">=0.0.2"
 
 [package.extras]
-dev = ["fastgit", "llms-txt (>=0.0.6)", "matplotlib", "nbclassic", "nbdev", "pyskills (>=0.0.30)", "pysym2md (>=0.0.6)", "pyyaml"]
+dev = ["fastgit", "llms-txt (>=0.0.6)", "matplotlib", "nbclassic", "nbdev", "pycachy (>=0.0.21)", "pyskills (>=0.0.30)", "pysym2md (>=0.0.6)", "pyyaml"]
 
 [[package]]
 name = "h11"
@@ -850,4 +850,4 @@ watchdog = ["watchdog (>=2.3)"]
 [metadata]
 lock-version = "2.1"
 python-versions = "^3.12"
-content-hash = "5ef058aecd7de57efe858b1ea51d393719c1c18a5c96b05f99acb790cbcc2d74"
+content-hash = "301cc6c458b7be1744c7e9f4e48f80a0a1d18733f439db7c4d31af5889884517"
