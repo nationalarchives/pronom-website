@@ -400,10 +400,7 @@
       "DependsOn": "ApiGatewayCloudWatchPolicy",
       "Properties": {
         "CloudWatchRoleArn": {
-          "Fn::GetAtt": [
-            "ApiGatewayCloudWatchRole",
-            "Arn"
-          ]
+          "Fn::GetAtt": ["ApiGatewayCloudWatchRole", "Arn"]
         }
       }
     }
