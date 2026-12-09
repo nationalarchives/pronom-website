@@ -363,41 +363,14 @@
               "Action": "sts:AssumeRole"
             }
           ]
-        }
-      }
-    },
-    "ApiGatewayCloudWatchPolicy": {
-      "Type": "AWS::IAM::Policy",
-      "Properties": {
-        "PolicyName": "pronom-api-gateway-cloudwatch",
-        "Roles": [
-          {
-            "Ref": "ApiGatewayCloudWatchRole"
-          }
-        ],
-        "PolicyDocument": {
-          "Version": "2012-10-17",
-          "Statement": [
-            {
-              "Effect": "Allow",
-              "Action": [
-                "logs:CreateLogGroup",
-                "logs:CreateLogStream",
-                "logs:DescribeLogGroups",
-                "logs:DescribeLogStreams",
-                "logs:PutLogEvents",
-                "logs:GetLogEvents",
-                "logs:FilterLogEvents"
-              ],
-              "Resource": "*"
-            }
-          ]
-        }
+        },
+        "ManagedPolicyArns": [
+          "arn:aws:iam::aws:policy/service-role/AmazonAPIGatewayPushToCloudWatchLogs"
+        ]
       }
     },
     "ApiGatewayAccount": {
       "Type": "AWS::ApiGateway::Account",
-      "DependsOn": "ApiGatewayCloudWatchPolicy",
       "Properties": {
         "CloudWatchRoleArn": {
           "Fn::GetAtt": ["ApiGatewayCloudWatchRole", "Arn"]
