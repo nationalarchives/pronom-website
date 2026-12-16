@@ -6,7 +6,7 @@ ARG PRONOM_BRANCH=main
 ARG ENVIRONMENT=prod
 COPY pyproject.toml poetry.lock package.json package-lock.json vite.config.js ./
 COPY src src
-RUN git clone -b ${PRONOM_BRANCH} https://github.com/nationalarchives/pronom /home/app/pronom
+RUN git clone -b "${PRONOM_BRANCH:-main}" https://github.com/nationalarchives/pronom /home/app/pronom
 RUN tna-build
 COPY . .
 RUN mkdir -p site/fmt site/x-fmt site/actor site/edit/fmt site/edit/x-fmt site/actor/edit site/assets
