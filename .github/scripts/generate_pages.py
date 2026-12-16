@@ -274,13 +274,18 @@ def get_releases():
                 reader = csv.reader(change_file)
                 for row in reader:
                     type_key = "New Signatures" if row[0] == "Signatures" else row[0]
+                    puid = row[1] if row[1] else ""
+                    try:
+                        description = f"{row[2]}: {row[3]}" if row[2] and row[3] else row[2] or row[3]
+                    except IndexError:
+                        description = ""
                     releases[
                         (
                             version,
                             date,
                         )
                     ][type_key].append(
-                        {"puid": row[1], "description": row[2] + ": " + row[3]}
+                        {"puid": puid, "description": description}
                     )
 
     sorted_releases = dict(
