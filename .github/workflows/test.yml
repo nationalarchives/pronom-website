@@ -25,7 +25,7 @@ jobs:
       - name: Start application
         run: |
           docker compose up --detach --wait --wait-timeout 120
-          docker compose exec app poetry run python .github/scripts/generate_index_file.py /home/app/pronom-signatures
+          docker compose exec app poetry run python .github/scripts/generate_index_file.py /home/app/pronom
         env:
           GITHUB_TOKEN: ${{ github.token }}
           COOKIES_DOMAIN: localhost

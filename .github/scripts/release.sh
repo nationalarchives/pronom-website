@@ -14,9 +14,9 @@ python .github/scripts/generate_external_links_json.py $S3_PERSISTENT_DATA_BUCKE
 
 docker compose up -d --build
 docker compose cp nginx:/usr/share/nginx/html/ .
-docker compose exec app poetry run python .github/scripts/generate_index_file.py /home/app/pronom-signatures
+docker compose exec app poetry run python .github/scripts/generate_index_file.py /home/app/pronom
 docker compose cp app:/home/app/indexes .
-docker compose cp app:/home/app/pronom-signatures .
+docker compose cp app:/home/app/pronom .
 
 LATEST_SIGNATURE_FILE=DROID_SignatureFile_$(gh api repos/nationalarchives/pronom/releases/latest | jq -r '.name').xml
 docker compose exec app poetry run python .github/scripts/generate_version_file.py "$LATEST_SIGNATURE_FILE"
@@ -69,7 +69,7 @@ aws s3 cp ../container-signatures.xml $S3_URL/container-signature.xml
 if [ $ENVIRONMENT = "test" ]; then
   aws s3 rm $S3_URL/robots.txt
 fi
-cd ../pronom-signatures/signatures
+cd ../pronom/signatures
 aws s3 sync . $S3_URL
 
 if [[ "$ENVIRONMENT" == "test" ]]; then

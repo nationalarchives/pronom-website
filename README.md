@@ -125,13 +125,7 @@ The Flask app is a single route for the search results page. It passes the local
 
 The service will be available at http://localhost:8081.
 
-If you would like the local website to run based on signatures on a branch other than `main`, open the `DockerFile.nginx` and change the line
-
-`RUN git clone https://github.com/nationalarchives/pronom /home/app/pronom-signatures`
-
-to
-
-`RUN git clone -b {branch name} https://github.com/nationalarchives/pronom /home/app/pronom-signatures`
+If you would like the local website to run based on signatures on a branch other than `main`, set the `PRONOM_BRANCH` environment variable in your `.env` file or export it in your shell before running `docker compose up`.
 
 #### Troubleshooting
 

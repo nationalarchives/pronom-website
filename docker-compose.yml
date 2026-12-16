@@ -9,6 +9,7 @@ services:
         COOKIES_DOMAIN: ${COOKIES_DOMAIN}
         SITE_ROOT: ${SITE_ROOT}
         ENVIRONMENT: ${ENVIRONMENT}
+        PRONOM_BRANCH: ${PRONOM_BRANCH}
     environment:
       - GITHUB_TOKEN=${GITHUB_TOKEN}
     ports:
